@@ -118,7 +118,12 @@ public partial class Form1 : Form
                 return;
             }
             lblOutput.Text = string.Empty;
-            MessageBox.Show("hola");
+            MessageBox.Show($"Cliente: {txtNombre.Text}\n"+
+                            $"DNI: {txtDni.Text}\n"+
+                            $"Contacto: {txtTelefono.Text}\n"+
+                            $"Vehiculo seleccionado: {cmbVehiculo.Text}",
+            "Revision de vehiculo"
+            );
         };
         Controls.Add(btnVerResumen);
 
